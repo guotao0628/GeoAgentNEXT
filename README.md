@@ -8,6 +8,8 @@
 
 GeoAgentNEXT 是 EonLociDB、EonLociMap 和 GeoAgentBuddy 的统一产品入口。开发者、研究者和教育工作者可以在这里比较三款工具的用途，再前往各自的官网查看文档、版本和使用条件。
 
+EonLoci 基础软件家族包括 EonLociDB 和 EonLociMap。EonLociDB 已提供单机 CLI 正式版。GeoAgentBuddy 是地理时空大模型与智能体工作台，仍在开发中，暂未发布。
+
 ## 按任务选择产品
 
 | 你想做什么 | 产品官网 | 示例 |
@@ -33,6 +35,8 @@ GeoAgentNEXT brings together three geospatial tools for developers, researchers 
 | Query observations and trace their sources | [EonLociDB](https://guotao0628.github.io/EonLociDB-website/en/) | Find stations in a watershed that recorded more than 30 mm of rain in a given hour. |
 | Add an interactive map to an application | [EonLociMap](https://guotao0628.github.io/EonLociMap-website/?lang=en) | Toggle parks, walking routes and transit stops on a neighborhood map. |
 | Explore spatial questions in teaching and research | [GeoAgentBuddy](https://guotao0628.github.io/GeoAgent-Studio/en/) | Describe a land cover study in natural language and review experiment runs and supporting evidence. |
+
+The EonLoci family includes EonLociDB and EonLociMap. EonLociDB offers a stable local CLI. GeoAgentBuddy is a workbench for geospatial models and agents. It is in development and has not been released.
 
 The current EonLociMap preview supports 2D maps on the web and Windows. 3D views and native mobile SDKs are planned. Each product has its own releases, documentation and terms of use.
 
