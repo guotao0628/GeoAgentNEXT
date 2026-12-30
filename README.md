@@ -33,7 +33,7 @@ GeoAgentNEXT brings together three geospatial tools for developers, researchers 
 | Task | Product website | Example |
 | --- | --- | --- |
 | Query observations and trace their sources | [EonLociDB](https://guotao0628.github.io/EonLociDB-website/en/) | Find stations in a watershed that recorded more than 30 mm of rain in a given hour. |
-| Add an interactive map to an application | [EonLociMap](https://guotao0628.github.io/EonLociMap-website/?lang=en) | Toggle parks, walking routes and transit stops on a neighborhood map. |
+| Add an interactive map to an application | [EonLociMap](https://guotao0628.github.io/EonLociMap-website/en/) | Toggle parks, walking routes and transit stops on a neighborhood map. |
 | Explore spatial questions in teaching and research | [GeoAgentBuddy](https://guotao0628.github.io/GeoAgent-Studio/en/) | Describe a land cover study in natural language and review experiment runs and supporting evidence. |
 
 The EonLoci family includes EonLociDB and EonLociMap. EonLociDB offers a stable local CLI. GeoAgentBuddy is a workbench for geospatial models and agents. It is in development and has not been released.
