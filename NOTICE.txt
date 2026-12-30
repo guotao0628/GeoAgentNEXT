@@ -1,3 +1,7 @@
+© 2026 GeoAgentNEXT. Product marks and interface images belong to their respective owners.
+
+EonLociDB sample CLI results are typeset. EonLociMap shows the Web SDK sample. GeoAgentBuddy shows a workspace detail.
+
 Land outlines: Natural Earth, public domain, via world-atlas. Illustrative projection only.
 
 world-atlas
